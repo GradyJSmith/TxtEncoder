@@ -2,3 +2,4 @@ txt_enc
 *.o
 unsafe.txt
 safe.txt
+txt_enc-*
