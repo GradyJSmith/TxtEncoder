@@ -1,5 +1,7 @@
 # TxtEncoder
 
+### *Window version in the works*
+
 A lightweight, zero-dependency C++23 command-line tool for encrypting sensitive text files (`unsafe.txt`) into Base64-encoded ciphertext (`safe.txt`) on Linux.
 
 Built from scratch using standard C++ and direct Linux kernel syscalls.
