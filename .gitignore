@@ -1,0 +1,4 @@
+txt_enc
+*.o
+unsafe.txt
+safe.txt
